@@ -15,6 +15,7 @@ const company = [
   { label: 'Our Work', href: '/portfolio' },
   { label: 'Services', href: '/services' },
   { label: 'Contact', href: '/contact' },
+  { label: 'Raya Rumble Privacy', href: '/privacy/raya-rumble' },
 ]
 
 export function Footer() {
