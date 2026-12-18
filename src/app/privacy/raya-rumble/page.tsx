@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 }
 
 const contactEmail = 'kotakkosong.play@gmail.com'
-const effectiveDate = '17 December 2026'
+const effectiveDate = '18 December 2026'
 
 const linkClass = 'font-medium text-soft-black underline decoration-yellow decoration-2 underline-offset-4 hover:bg-yellow/30'
 
@@ -36,7 +36,8 @@ export default function RayaRumblePrivacyPage() {
           <div className="space-y-6 text-base leading-relaxed text-soft-black/80">
             <p>
               Raya Rumble (&ldquo;the game&rdquo;) is made by Kotak Kosong (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This
-              policy explains what information the game uses, why, and the choices you have. We wrote it to match what
+              policy explains what information the game uses, why, and the choices you have. It covers the game on Android,
+              iPhone and iPad. We wrote it to match what
               the game really does. If that changes, we will update this page.
             </p>
             <p>
@@ -54,10 +55,10 @@ export default function RayaRumblePrivacyPage() {
               <li>The game has no ads, no in-app purchases and no third-party analytics.</li>
               <li>
                 To let you play online, the game uses Epic Online Services (EOS), which receives an anonymous device
-                sign-in ID and the details needed to connect you to other players.
+                sign-in ID, your device model and the details needed to connect you to other players.
               </li>
               <li>
-                Other players in your match can see your player name and, because the game connects phones directly,
+                Other players in your match can see your player name and, because the game connects devices directly,
                 your network (IP) address.
               </li>
               <li>The game is for players aged 13 and over.</li>
@@ -92,17 +93,18 @@ export default function RayaRumblePrivacyPage() {
               <ul className="list-disc space-y-3 pl-5 marker:text-yellow">
                 <li>
                   <strong className="text-soft-black">An anonymous device sign-in.</strong> The game asks EOS to create
-                  a &ldquo;device ID&rdquo; credential for your install, and EOS gives your install a Product User ID.
+                  a &ldquo;device ID&rdquo; credential for your install, and EOS gives your install a Product User ID. The game
+                  sends your device model with this request.
                   This lets the game recognise your device during a session without an account. It does not contain
                   your name, email address or phone number.
                 </li>
                 <li>
                   <strong className="text-soft-black">Lobby and match details.</strong> When you host or join a lobby,
-                  EOS holds the information needed to find and join it, such as the lobby code, the game version and
+                  EOS holds the information needed to find and join it, such as the lobby code, the network version of the game and
                   the state of the lobby (for example waiting or in a match).
                 </li>
                 <li>
-                  <strong className="text-soft-black">Network connection data.</strong> Online matches connect phones
+                  <strong className="text-soft-black">Network connection data.</strong> Online matches connect devices
                   to each other directly (peer to peer), using Epic&rsquo;s relay servers when a direct link is not
                   possible. This means your IP address is visible to Epic&rsquo;s servers and to the other players in
                   your match, as is normal for this kind of connection.
@@ -121,10 +123,16 @@ export default function RayaRumblePrivacyPage() {
                 .
               </p>
 
-              <h3 className="mb-2 mt-6 text-lg font-semibold text-soft-black">3. Information Google Play provides</h3>
+              <h3 className="mb-2 mt-6 text-lg font-semibold text-soft-black">3. Information the app stores provide</h3>
               <p>
-                If you install the game from Google Play, Google may give us general information such as install
-                numbers, device models, Android versions and crash reports. This does not identify you to us.
+                If you install the game from Google Play or the Apple App Store, Google or Apple may give us general
+                information such as install numbers, device models, system versions and crash reports. This does not
+                identify you to us.
+              </p>
+              <p className="mt-3">
+                If you join a test version through Apple&rsquo;s TestFlight, Apple also gives us crash reports and any
+                feedback or screenshots you choose to send. If we invite you by email, we see the email address we
+                invited.
               </p>
             </div>
 
@@ -132,17 +140,17 @@ export default function RayaRumblePrivacyPage() {
               <h2 className="font-heading mb-4 text-2xl font-bold text-soft-black">What the game does not collect</h2>
               <p>
                 The game does not ask for or collect your location, contacts, photos or files, microphone or camera
-                recordings, email address, phone number or payment details. It does not include advertising or an
-                advertising ID, and it does not track you across other apps or websites.
+                recordings, email address, phone number or payment details. It does not show advertising, does not ask to use your
+                advertising ID, and does not track you across other apps or websites.
               </p>
             </div>
 
             <div>
               <h2 className="font-heading mb-4 text-2xl font-bold text-soft-black">Why we use this information</h2>
               <ul className="list-disc space-y-3 pl-5 marker:text-yellow">
-                <li>To sign you in and run online matches (device ID, lobby and connection data).</li>
+                <li>To sign you in and run online matches (device ID, device model, lobby and connection data).</li>
                 <li>To show your player name to the other players in your match.</li>
-                <li>To keep the game working and fix crashes, using the reports Google Play provides.</li>
+                <li>To keep the game working and fix crashes, using the reports and feedback described above.</li>
               </ul>
               <p className="mt-3">We do not sell your information.</p>
             </div>
@@ -152,15 +160,15 @@ export default function RayaRumblePrivacyPage() {
               <ul className="list-disc space-y-3 pl-5 marker:text-yellow">
                 <li>
                   <strong className="text-soft-black">Other players in your match</strong> can see your player name and
-                  the network address your phone connects from.
+                  the network address your device connects from.
                 </li>
                 <li>
                   <strong className="text-soft-black">Epic Games</strong> receives the information needed to run
                   online play, as described above.
                 </li>
                 <li>
-                  <strong className="text-soft-black">Google</strong> receives the usual information any Google Play
-                  app gives it.
+                  <strong className="text-soft-black">Google or Apple</strong> receives the usual information any app from
+                  its store gives it.
                 </li>
               </ul>
               <p className="mt-3">
@@ -183,8 +191,7 @@ export default function RayaRumblePrivacyPage() {
               </h2>
               <ul className="list-disc space-y-3 pl-5 marker:text-yellow">
                 <li>
-                  <strong className="text-soft-black">Local data:</strong> uninstalling the game or clearing its
-                  storage removes your name, settings and progress from your device.
+                  <strong className="text-soft-black">Local data:</strong> uninstalling the game removes your name, settings and progress from your device.
                 </li>
                 <li>
                   <strong className="text-soft-black">Online data:</strong> if you want the anonymous online ID created
@@ -223,8 +230,7 @@ export default function RayaRumblePrivacyPage() {
               <h2 className="font-heading mb-4 text-2xl font-bold text-soft-black">Changes to this policy</h2>
               <p>
                 If we change how the game handles information (for example by adding ads, purchases or analytics), we
-                will update this page and the effective date above, and update the game&rsquo;s Google Play listing as
-                needed.
+                will update this page and the effective date above, and update the game&rsquo;s store listings as needed.
               </p>
             </div>
 
